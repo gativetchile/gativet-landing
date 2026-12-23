@@ -11,8 +11,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;500;600;700&display=swap"
     rel="stylesheet" />
-  <link rel="icon" type="image/png" href="./static/media/Logo.png" />
-  <script>
+<link rel="icon" type="image/png" href="{{ url_for('static', filename='media/Logo.png') }}" />  <script>
     tailwind.config = {
       theme: {
         extend: {
@@ -41,7 +40,7 @@
   <header class="sticky top-0 z-50 border-b border-emerald-950/10 bg-bone/85 backdrop-blur-md">
     <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
       <a href="#" class="flex items-center gap-2.5">
-        <img src="./static/media/Logo.png" alt="Logo de GatiVet"
+        <img src="{{ url_for('static', filename='media/Logo.png') }}" alt="Logo de GatiVet"
           class="h-11 w-11 rounded-2xl object-contain bg-white p-0.5 shadow-sm ring-1 ring-emerald-950/10" />
       </a>
       <nav class="hidden items-center gap-2 text-[15px] font-semibold text-emerald-950/75 md:flex">
@@ -62,7 +61,7 @@
           Consultas
         </a>
       </nav>
-      <a href="https://wa.me/56983334242?text=Hola%20GatiVet%2C%20quiero%20reservar%20una%20visita%20a%20domicilio."
+      <a href="https://wa.me/56900000000?text=Hola%20GatiVet%2C%20quiero%20reservar%20una%20visita%20a%20domicilio."
         target="_blank" rel="noopener"
         class="rounded-full bg-[#63d9cd] px-5 py-2.5 text-[15px] font-bold text-white shadow-sm hover:bg-[#4ec7bb] transition">
         Reservar por WhatsApp
@@ -88,7 +87,7 @@
           Reservas directas por WhatsApp y consultas por correo.
         </p>
         <div class="flex flex-wrap gap-3 pt-1">
-          <a href="https://wa.me/56983334242?text=Hola%20GatiVet%2C%20quiero%20reservar%20una%20visita%20a%20domicilio."
+          <a href="https://wa.me/56900000000?text=Hola%20GatiVet%2C%20quiero%20reservar%20una%20visita%20a%20domicilio."
             target="_blank" rel="noopener"
             class="rounded-full bg-[#63d9cd] px-7 py-3.5 text-base font-bold text-white hover:bg-[#3cb8ac] transition">
             Agendar por WhatsApp
@@ -123,7 +122,7 @@
             <span class="rounded-full bg-white px-3 py-0.5 text-sm font-bold text-sageDark">Disponible</span>
           </div>
           <div class="space-y-4 text-[15px]">
-            <a href="https://wa.me/56983334242?text=Hola%20GatiVet%2C%20quiero%20reservar%20un%20chequeo%20a%20domicilio."
+            <a href="https://wa.me/56900000000?text=Hola%20GatiVet%2C%20quiero%20reservar%20un%20chequeo%20a%20domicilio."
               target="_blank" rel="noopener"
               class="flex items-start justify-between gap-3 rounded-xl border border-[#63d9cd]/30 bg-white/90 p-3.5 hover:-translate-y-0.5 hover:border-[#63d9cd] hover:shadow-sm transition duration-200">
               <div>
@@ -133,7 +132,7 @@
               <span
                 class="shrink-0 rounded-lg bg-[#63d9cd] px-3 py-1 text-sm font-bold text-white shadow-sm">Reservar</span>
             </a>
-            <a href="https://wa.me/56983334242?text=Hola%20GatiVet%2C%20quiero%20coordinar%20vacunas%20o%20desparasitaci%C3%B3n."
+            <a href="https://wa.me/56900000000?text=Hola%20GatiVet%2C%20quiero%20coordinar%20vacunas%20o%20desparasitaci%C3%B3n."
               target="_blank" rel="noopener"
               class="flex items-start justify-between gap-3 rounded-xl border border-[#63d9cd]/30 bg-white/90 p-3.5 hover:-translate-y-0.5 hover:border-[#63d9cd] hover:shadow-sm transition duration-200">
               <div>
@@ -143,7 +142,7 @@
               <span
                 class="shrink-0 rounded-lg bg-[#63d9cd] px-3 py-1 text-sm font-bold text-white shadow-sm">Reservar</span>
             </a>
-            <a href="https://wa.me/56983334242?text=Hola%20GatiVet%2C%20necesito%20apoyo%20para%20mascota%20adulto%20mayor."
+            <a href="https://wa.me/56900000000?text=Hola%20GatiVet%2C%20necesito%20apoyo%20para%20mascota%20adulto%20mayor."
               target="_blank" rel="noopener"
               class="flex items-start justify-between gap-3 rounded-xl border border-[#63d9cd]/30 bg-white/90 p-3.5 hover:-translate-y-0.5 hover:border-[#63d9cd] hover:shadow-sm transition duration-200">
               <div>
@@ -202,8 +201,61 @@
           <p
             class="inline-flex items-center rounded-full bg-[#63d9cd]/20 px-3 py-1 text-xs font-bold tracking-wider text-sageDark">
             03 / DIAGNÓSTICO</p>
-          <h3 class="mt-4 font-display text-[1.65rem]
-            <!-- FAQ breve -->
+          <h3 class="mt-4 font-display text-[1.65rem] font-semibold text-ink">Muestras y derivación</h3>
+          <p class="mt-2 text-base leading-relaxed text-emerald-950/75">
+            Coordinación de exámenes de laboratorio y derivación clara a imagenología o cirugía cuando el caso lo exige.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cobertura -->
+  <section id="cobertura" class="px-5 py-20">
+    <div
+      class="mx-auto grid max-w-6xl gap-8 rounded-[2rem] border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-8 text-ink shadow-xl shadow-emerald-950/5 md:grid-cols-12 md:p-12">
+      <div class="md:col-span-7 space-y-4">
+        <p class="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-sage">
+          <span class="h-2.5 w-2.5 rounded-full bg-[#63d9cd]"></span>
+          Zona de atención
+        </p>
+        <h2 class="font-display text-4xl font-semibold sm:text-[2.75rem]">Cobertura programada por sectores</h2>
+        <p class="text-base leading-relaxed text-emerald-950/75">
+          Agrupamos rutas diarias para optimizar tiempos de traslado y mantener tarifas transparentes. Confirma tu
+          sector por WhatsApp antes de agendar.
+        </p>
+        <div class="flex flex-wrap gap-2 pt-2">
+          <span
+            class="rounded-full border border-[#63d9cd]/50 bg-[#63d9cd]/15 px-4 py-1.5 text-sm font-semibold text-ink">Puente
+            Alto</span>
+          <span
+            class="rounded-full border border-[#63d9cd]/50 bg-[#63d9cd]/15 px-4 py-1.5 text-sm font-semibold text-ink">La
+            Florida</span>
+          <span
+            class="rounded-full border border-[#63d9cd]/50 bg-[#63d9cd]/15 px-4 py-1.5 text-sm font-semibold text-ink">Peñalolén</span>
+          <span
+            class="rounded-full border border-[#63d9cd]/50 bg-[#63d9cd]/15 px-4 py-1.5 text-sm font-semibold text-ink">Macul</span>
+          <span
+            class="rounded-full border border-[#63d9cd]/50 bg-[#63d9cd]/15 px-4 py-1.5 text-sm font-semibold text-ink">Ñuñoa</span>
+        </div>
+      </div>
+      <div
+        class="flex flex-col justify-between rounded-2xl border border-[#63d9cd]/40 bg-white/90 p-6 shadow-sm md:col-span-5">
+        <div class="space-y-2 text-[15px]">
+          <p class="font-bold text-sageDark">Horarios de ruta</p>
+          <p class="text-ink/90">Lunes a sábado: 09:00 – 19:30 hrs</p>
+          <p class="text-sm text-emerald-950/70">Urgencias vitales requieren clínica 24/7 con hospitalización.</p>
+        </div>
+        <a href="https://wa.me/56900000000?text=Hola%20GatiVet%2C%20quiero%20consultar%20cobertura%20para%20mi%20comuna."
+          target="_blank" rel="noopener"
+          class="mt-6 inline-flex w-full items-center justify-center rounded-xl bg-[#63d9cd] px-4 py-3 text-[15px] font-bold text-white shadow-sm hover:bg-[#3cb8ac] transition">
+          Consultar mi comuna por WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ breve -->
   <section id="faq" class="mx-auto max-w-4xl px-5 pb-20">
     <p class="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-sage">
       <span class="h-2 w-2 rounded-full bg-[#63d9cd]"></span>
@@ -211,23 +263,125 @@
     </p>
     <h2 class="mt-2 font-display text-4xl font-semibold text-ink mb-6">Preguntas frecuentes</h2>
     <div class="space-y-3">
-      <details class="group rounded-2xl border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-5 shadow-sm transition duration-200 hover:border-[#63d9cd] open:border-[#63d9cd] open:shadow-md">
-        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-bold text-ink marker:content-none">
+      <details
+        class="group rounded-2xl border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-5 shadow-sm transition duration-200 hover:border-[#63d9cd] open:border-[#63d9cd] open:shadow-md">
+        <summary
+          class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-bold text-ink marker:content-none">
           <span>¿Cómo se agendan las visitas?</span>
-          <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#63d9cd]/25 text-sm font-bold text-sageDark transition-transform duration-200 group-open:rotate-45">+</span>
+          <span
+            class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#63d9cd]/25 text-sm font-bold text-sageDark transition-transform duration-200 group-open:rotate-45">+</span>
         </summary>
         <p class="mt-3 border-t border-[#63d9cd]/25 pt-3 text-[15px] leading-relaxed text-emerald-950/75">
-          Directo por WhatsApp para coordinar ruta, horario y tipo de atención en el momento. El formulario de esta página es solo para consultas generales.
+          Directo por WhatsApp para coordinar ruta, horario y tipo de atención en el momento. El formulario de esta
+          página es solo para consultas generales.
         </p>
       </details>
-      <details class="group rounded-2xl border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-5 shadow-sm transition duration-200 hover:border-[#63d9cd] open:border-[#63d9cd] open:shadow-md">
-        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-bold text-ink marker:content-none">
+      <details
+        class="group rounded-2xl border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-5 shadow-sm transition duration-200 hover:border-[#63d9cd] open:border-[#63d9cd] open:shadow-md">
+        <summary
+          class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-bold text-ink marker:content-none">
           <span>¿Atienden urgencias graves a domicilio?</span>
-          <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#63d9cd]/25 text-sm font-bold text-sageDark transition-transform duration-200 group-open:rotate-45">+</span>
+          <span
+            class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#63d9cd]/25 text-sm font-bold text-sageDark transition-transform duration-200 group-open:rotate-45">+</span>
         </summary>
         <p class="mt-3 border-t border-[#63d9cd]/25 pt-3 text-[15px] leading-relaxed text-emerald-950/75">
-          No: si hay dificultad respiratoria severa, convulsiones activas o trauma mayor, priorizamos derivarte de inmediato a un centro con oxígeno y monitoreo.
+          No: si hay dificultad respiratoria severa, convulsiones activas o trauma mayor, priorizamos derivarte de
+          inmediato a un centro con oxígeno y monitoreo.
         </p>
       </details>
     </div>
   </section>
+
+  <!-- Formulario de Consultas -->
+  <section id="consultas" class="border-t border-emerald-950/10 bg-white px-5 py-20">
+    <div
+      class="mx-auto max-w-2xl rounded-[2rem] border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-8 shadow-xl shadow-emerald-950/5 sm:p-10">
+      <p class="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-sage">
+        <span class="h-2 w-2 rounded-full bg-[#63d9cd]"></span>
+        Consultas por correo
+      </p>
+      <h2 class="mt-2 font-display text-4xl font-semibold text-ink">Escríbenos a GatiVet</h2>
+      <p class="mt-2 text-base text-emerald-950/75">
+        ¿Dudas sobre vacunas, exámenes, cobertura o convenios? Tu mensaje llegará directo a <span
+          class="font-semibold text-ink">gativet.chile@gmail.com</span>. Para reservar hora, usa WhatsApp.
+      </p>
+
+      <form id="consulta-form" action="https://formsubmit.co/ajax/gativet.chile@gmail.com" method="POST"
+        class="mt-6 grid gap-4 sm:grid-cols-2">
+        <input type="hidden" name="_subject" value="Nueva consulta web - GatiVet" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_captcha" value="false" />
+
+        <div>
+          <label class="mb-1 block text-sm font-bold text-ink">Tu nombre</label>
+          <input type="text" name="nombre" required
+            class="w-full rounded-xl border border-[#63d9cd]/40 bg-white/95 px-4 py-3 text-base focus:border-[#63d9cd] focus:ring-2 focus:ring-[#63d9cd]/25 focus:outline-none transition" />
+        </div>
+        <div>
+          <label class="mb-1 block text-sm font-bold text-ink">Tu correo</label>
+          <input type="email" name="email" required placeholder="tutor@correo.cl"
+            class="w-full rounded-xl border border-[#63d9cd]/40 bg-white/95 px-4 py-3 text-base focus:border-[#63d9cd] focus:ring-2 focus:ring-[#63d9cd]/25 focus:outline-none transition" />
+        </div>
+        <div class="sm:col-span-2">
+          <label class="mb-1 block text-sm font-bold text-ink">Especie / Comuna (opcional)</label>
+          <input type="text" name="contexto" placeholder="Ej. Gato adulto, Puente Alto"
+            class="w-full rounded-xl border border-[#63d9cd]/40 bg-white/95 px-4 py-3 text-base focus:border-[#63d9cd] focus:ring-2 focus:ring-[#63d9cd]/25 focus:outline-none transition" />
+        </div>
+        <div class="sm:col-span-2">
+          <label class="mb-1 block text-sm font-bold text-ink">Consulta</label>
+          <textarea name="mensaje" rows="4" required placeholder="Escribe tu duda aquí..."
+            class="w-full rounded-xl border border-[#63d9cd]/40 bg-white/95 px-4 py-3 text-base focus:border-[#63d9cd] focus:ring-2 focus:ring-[#63d9cd]/25 focus:outline-none transition"></textarea>
+        </div>
+        <button type="submit" id="consulta-btn"
+          class="sm:col-span-2 rounded-xl bg-[#63d9cd] py-3.5 text-base font-bold text-white shadow-sm hover:bg-[#3cb8ac] transition">
+          Enviar consulta por correo
+        </button>
+        <p id="consulta-estado" class="sm:col-span-2 hidden rounded-xl px-4 py-3 text-[15px] font-semibold"></p>
+      </form>
+    </div>
+  </section>
+  <footer class="border-t border-emerald-950/10 bg-bone px-5 py-8 text-center text-sm text-emerald-950/60">
+    GatiVet · Medicina veterinaria a domicilio · gativet.chile@gmail.com
+  </footer>
+
+  <!-- Popup de confirmación de envío -->
+<div
+  id="consulta-modal"
+  class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/45 px-5 backdrop-blur-xs"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="consulta-modal-titulo"
+>
+  <div class="w-full max-w-md rounded-[2rem] border border-[#63d9cd]/50 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-7 text-center shadow-2xl">
+    <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#63d9cd]/25 text-2xl font-bold text-sageDark">
+      ✓
+    </div>
+    <h3 id="consulta-modal-titulo" class="mt-4 font-display text-2xl font-semibold text-ink">
+      ¡Mensaje enviado!
+    </h3>
+    <p class="mt-2 text-[15px] leading-relaxed text-emerald-950/80">
+      Tu consulta fue enviada a <span class="font-semibold text-ink">gativet.chile@gmail.com</span>. Nuestro equipo se pondrá en contacto contigo a la brevedad.
+    </p>
+    <div class="mt-6 flex flex-col gap-2.5 sm:flex-row sm:justify-center">
+      <button
+        type="button"
+        id="consulta-modal-cerrar"
+        class="rounded-full bg-[#63d9cd] px-6 py-2.5 text-[15px] font-bold text-white shadow-sm hover:bg-[#3cb8ac] transition"
+      >
+        Entendido
+      </button>
+      <a
+        href="https://wa.me/56900000000?text=Hola%20GatiVet%2C%20acabo%20de%20enviar%20una%20consulta%20por%20correo."
+        target="_blank"
+        rel="noopener"
+        class="rounded-full border border-emerald-950/15 bg-white px-5 py-2.5 text-[15px] font-bold text-ink hover:border-[#63d9cd] transition"
+      >
+        Escribir por WhatsApp
+      </a>
+    </div>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/app.js') }}" defer></script></body>
+
+</html>
