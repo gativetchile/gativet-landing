@@ -294,40 +294,57 @@
   </section>
 
   <!-- Formulario de Consultas -->
-  <form id="consulta-form" action="https://formsubmit.co/ajax/gativet.chile@gmail.com" method="POST"
-    class="mt-6 grid gap-4 sm:grid-cols-2">
-    <input type="hidden" name="_subject" value="Nueva consulta web - GatiVet" />
-    <input type="hidden" name="_template" value="table" />
-    <input type="hidden" name="_captcha" value="false" />
-    <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
+  <section id="consultas" class="border-t border-emerald-950/10 bg-white px-5 py-20">
+    <div
+      class="mx-auto max-w-2xl rounded-[2rem] border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-8 shadow-xl shadow-emerald-950/5 sm:p-10">
+      <p class="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-sage">
+        <span class="h-2 w-2 rounded-full bg-[#63d9cd]"></span>
+        Consultas por correo
+      </p>
+      <h2 class="mt-2 font-display text-4xl font-semibold text-ink">Escríbenos a GatiVet</h2>
+      <p class="mt-2 text-base text-emerald-950/75">
+        ¿Dudas sobre vacunas, exámenes, cobertura o convenios? Tu mensaje llegará directo a <span
+          class="font-semibold text-ink">gativet.chile@gmail.com</span>. Para reservar hora, usa WhatsApp.
+      </p>
 
-    <div>
-      <label for="consulta-nombre" class="mb-1 block text-sm font-bold text-ink">Tu nombre</label>
-      <input id="consulta-nombre" type="text" name="nombre" required autocomplete="name"
-        class="w-full rounded-xl border border-[#63d9cd]/40 bg-white/95 px-4 py-3 text-base focus:border-[#63d9cd] focus:ring-2 focus:ring-[#63d9cd]/25 focus:outline-none transition" />
+      <form id="consulta-form" action="https://formsubmit.co/ajax/gativet.chile@gmail.com" method="POST"
+        class="mt-6 grid gap-4 sm:grid-cols-2">
+        <input type="hidden" name="_subject" value="Nueva consulta web - GatiVet" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
+
+        <div>
+          <label for="consulta-nombre" class="mb-1 block text-sm font-bold text-ink">Tu nombre</label>
+          <input id="consulta-nombre" type="text" name="nombre" required autocomplete="name"
+            class="w-full rounded-xl border border-[#63d9cd]/40 bg-white/95 px-4 py-3 text-base focus:border-[#63d9cd] focus:ring-2 focus:ring-[#63d9cd]/25 focus:outline-none transition" />
+        </div>
+        <div>
+          <label for="consulta-email" class="mb-1 block text-sm font-bold text-ink">Tu correo</label>
+          <input id="consulta-email" type="email" name="email" required autocomplete="email"
+            placeholder="tutor@correo.cl"
+            class="w-full rounded-xl border border-[#63d9cd]/40 bg-white/95 px-4 py-3 text-base focus:border-[#63d9cd] focus:ring-2 focus:ring-[#63d9cd]/25 focus:outline-none transition" />
+        </div>
+        <div class="sm:col-span-2">
+          <label for="consulta-contexto" class="mb-1 block text-sm font-bold text-ink">Especie / Comuna
+            (opcional)</label>
+          <input id="consulta-contexto" type="text" name="contexto" placeholder="Ej. Gato adulto, Puente Alto"
+            class="w-full rounded-xl border border-[#63d9cd]/40 bg-white/95 px-4 py-3 text-base focus:border-[#63d9cd] focus:ring-2 focus:ring-[#63d9cd]/25 focus:outline-none transition" />
+        </div>
+        <div class="sm:col-span-2">
+          <label for="consulta-mensaje" class="mb-1 block text-sm font-bold text-ink">Consulta</label>
+          <textarea id="consulta-mensaje" name="mensaje" rows="4" required placeholder="Escribe tu duda aquí..."
+            class="w-full rounded-xl border border-[#63d9cd]/40 bg-white/95 px-4 py-3 text-base focus:border-[#63d9cd] focus:ring-2 focus:ring-[#63d9cd]/25 focus:outline-none transition"></textarea>
+        </div>
+        <button type="submit" id="consulta-btn"
+          class="sm:col-span-2 rounded-xl bg-[#63d9cd] py-3.5 text-base font-bold text-white shadow-sm hover:bg-[#3cb8ac] disabled:opacity-60 transition">
+          Enviar consulta por correo
+        </button>
+        <p id="consulta-estado" role="status" aria-live="polite"
+          class="sm:col-span-2 hidden rounded-xl px-4 py-3 text-[15px] font-semibold"></p>
+      </form>
     </div>
-    <div>
-      <label for="consulta-email" class="mb-1 block text-sm font-bold text-ink">Tu correo</label>
-      <input id="consulta-email" type="email" name="email" required autocomplete="email" placeholder="tutor@correo.cl"
-        class="w-full rounded-xl border border-[#63d9cd]/40 bg-white/95 px-4 py-3 text-base focus:border-[#63d9cd] focus:ring-2 focus:ring-[#63d9cd]/25 focus:outline-none transition" />
-    </div>
-    <div class="sm:col-span-2">
-      <label for="consulta-contexto" class="mb-1 block text-sm font-bold text-ink">Especie / Comuna (opcional)</label>
-      <input id="consulta-contexto" type="text" name="contexto" placeholder="Ej. Gato adulto, Puente Alto"
-        class="w-full rounded-xl border border-[#63d9cd]/40 bg-white/95 px-4 py-3 text-base focus:border-[#63d9cd] focus:ring-2 focus:ring-[#63d9cd]/25 focus:outline-none transition" />
-    </div>
-    <div class="sm:col-span-2">
-      <label for="consulta-mensaje" class="mb-1 block text-sm font-bold text-ink">Consulta</label>
-      <textarea id="consulta-mensaje" name="mensaje" rows="4" required placeholder="Escribe tu duda aquí..."
-        class="w-full rounded-xl border border-[#63d9cd]/40 bg-white/95 px-4 py-3 text-base focus:border-[#63d9cd] focus:ring-2 focus:ring-[#63d9cd]/25 focus:outline-none transition"></textarea>
-    </div>
-    <button type="submit" id="consulta-btn"
-      class="sm:col-span-2 rounded-xl bg-[#63d9cd] py-3.5 text-base font-bold text-white shadow-sm hover:bg-[#3cb8ac] disabled:opacity-60 transition">
-      Enviar consulta por correo
-    </button>
-    <p id="consulta-estado" role="status" aria-live="polite"
-      class="sm:col-span-2 hidden rounded-xl px-4 py-3 text-[15px] font-semibold"></p>
-  </form>
+  </section>
   <footer class="border-t border-emerald-950/10 bg-bone px-5 py-8 text-center text-sm text-emerald-950/60">
     GatiVet · Medicina veterinaria a domicilio · gativet.chile@gmail.com
   </footer>
