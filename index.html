@@ -320,8 +320,7 @@
     y controles preventivos anuales en un entorno sin exposición a otras mascotas.
   </p>
 </article>
-
-        <article
+<article
   class="rounded-3xl border border-[#63d9cd]/40 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-7 shadow-sm hover:-translate-y-0.5 hover:border-[#63d9cd] hover:shadow-md transition duration-200">
   <div class="flex items-center gap-3">
     <span
@@ -341,6 +340,22 @@
     sin hacerte esperar días extra: exámenes frecuentes como hemograma o perfil bioquímico suelen estar listos al
     día siguiente de la toma (siempre sujeto a los tiempos de procesamiento del laboratorio).
   </p>
+
+  
+  <!-- Botón  OJO-->
+  <button
+  type="button"
+  onclick="abrirModal('modal-examenes')"
+  aria-haspopup="dialog"
+  aria-controls="modal-examenes"
+  class="mt-auto self-start inline-flex items-center gap-1.5 pt-4 text-sm font-semibold text-teal-700 hover:text-teal-800 transition-colors cursor-pointer"
+>
+  Ver qué incluye y cómo funciona
+  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+  </svg>
+</button>
+<!-- Botón  -->
 </article>
 
 
@@ -588,6 +603,126 @@
   </div>
 
   <script src="./static/media/js/app.js" defer></script>
+<div
+  id="modal-examenes"
+  class="modal-gativet fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="titulo-modal-examenes"
+  onclick="if (event.target === this) cerrarModal(this.id)"
+>
+  <div class="relative w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-2xl bg-white p-6 shadow-xl sm:p-7">
+    <!-- Botón cerrar -->
+    <button
+      type="button"
+      onclick="cerrarModal('modal-examenes')"
+      aria-label="Cerrar ventana"
+      class="absolute top-4 right-4 rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-700 transition-colors cursor-pointer"
+    >
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+
+    <!-- Encabezado -->
+    <div class="pr-8">
+      <h3 id="titulo-modal-examenes" class="text-xl font-bold text-slate-900">
+        Toma de muestras y exámenes
+      </h3>
+      <p class="mt-1 text-sm text-slate-600">
+        Evaluación diagnóstica sin salir de casa, reduciendo el estrés de tu mascota durante el procedimiento.
+      </p>
+    </div>
+
+    <!-- Contenido -->
+    <div class="mt-5 space-y-5 text-sm text-slate-700">
+      <div>
+        <h4 class="font-semibold text-slate-900 mb-2">¿Qué exámenes realizamos?</h4>
+        <ul class="space-y-2">
+          <li class="flex items-start gap-2">
+            <svg class="w-4 h-4 mt-0.5 shrink-0 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+            </svg>
+            <span><strong>Test rápidos en la visita:</strong> detección de FeLV y FIV (leucemia e inmunodeficiencia felina) al momento.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <svg class="w-4 h-4 mt-0.5 shrink-0 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+            </svg>
+            <span><strong>Laboratorio externo:</strong> muestras de sangre y orina (hemograma, perfil bioquímico, urianálisis, entre otros según criterio clínico).</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="flex items-start gap-2.5 rounded-xl bg-slate-50 p-3.5 border border-slate-100">
+        <svg class="w-5 h-5 mt-0.5 shrink-0 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" stroke-width="2" />
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 7v5l3 2" />
+        </svg>
+        <p>
+          <strong>Plazo estimado:</strong> los resultados de laboratorio suelen estar listos en <strong>~24 horas</strong> una vez procesada la muestra.
+        </p>
+      </div>
+
+      <!-- Beneficio diferenciador -->
+      <div class="rounded-xl bg-teal-50 border border-teal-100 p-4">
+        <h4 class="font-semibold text-teal-900 mb-1">Acompañamiento post-examen incluido</h4>
+        <p class="text-teal-800 leading-relaxed">
+          Una vez recibido el informe, Nico revisa los resultados contigo por WhatsApp en horario hábil para explicarte en palabras simples qué significa cada valor y entregarte las indicaciones iniciales, sin costo adicional.
+        </p>
+        <p class="mt-2 text-xs text-teal-700">
+          Si el caso requiere seguimiento continuo, ajustes de tratamientos crónicos, una nueva evaluación física o aparecen síntomas distintos, coordinamos un control a domicilio o una nueva visita.
+        </p>
+      </div>
+
+      <p class="text-xs text-slate-500">
+        Los exámenes y la toma de muestras tienen un valor adicional a la visita base, cotizado según el tipo de examen requerido.
+      </p>
+    </div>
+
+    <!-- Botones de acción -->
+    <div class="mt-6 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+      <button
+        type="button"
+        onclick="cerrarModal('modal-examenes')"
+        class="rounded-xl border border-slate-200 px-4 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-50 transition-colors cursor-pointer"
+      >
+        Cerrar
+      </button>
+      <a
+        href="#contacto"
+        onclick="cerrarModal('modal-examenes')"
+        class="rounded-xl bg-teal-700 px-5 py-2.5 text-center text-sm font-semibold text-white hover:bg-teal-800 transition-colors"
+      >
+        Consultar por exámenes
+      </a>
+    </div>
+  </div>
+</div>
+<script>
+  function abrirModal(id) {
+    const modal = document.getElementById(id);
+    if (!modal) return;
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+    document.body.classList.add('overflow-hidden');
+  }
+
+  function cerrarModal(id) {
+    const modal = document.getElementById(id);
+    if (!modal) return;
+    modal.classList.add('hidden');
+    modal.classList.remove('flex');
+    document.body.classList.remove('overflow-hidden');
+  }
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    const abiertos = document.querySelectorAll('.modal-gativet:not(.hidden)');
+    abiertos.forEach((modal) => cerrarModal(modal.id));
+  });
+</script>
+
 </body>
 
 </html>
