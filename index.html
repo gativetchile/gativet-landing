@@ -319,6 +319,19 @@
     Esquemas de vacunación según edad y estilo de vida en gatos y perros, desparasitación interna/externa
     y controles preventivos anuales en un entorno sin exposición a otras mascotas.
   </p>
+  <button
+  type="button"
+  onclick="abrirModal('modal-vacunas')"
+  aria-haspopup="dialog"
+  aria-controls="modal-vacunas"
+  class="mt-auto self-start inline-flex items-center gap-1.5 pt-4 text-sm font-semibold text-teal-700 hover:text-teal-800 transition-colors cursor-pointer"
+>
+  Ver vacunas y detalles
+  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+  </svg>
+</button>
+
 </article>
 <article
   class="rounded-3xl border border-[#63d9cd]/40 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-7 shadow-sm hover:-translate-y-0.5 hover:border-[#63d9cd] hover:shadow-md transition duration-200">
@@ -413,7 +426,6 @@
 
       </div>
     </div>
-  </section>
   <div class="mt-6 rounded-2xl bg-slate-100 border border-slate-200 px-5 py-4 text-sm text-slate-700 flex items-start gap-3">
         <svg class="w-5 h-5 text-slate-500 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="12" cy="12" r="10"></circle>
@@ -423,6 +435,8 @@
           <strong>Qué no realizamos en domicilio:</strong> urgencias vitales, hospitalización, cirugías, radiografías ni ecografías. Si al evaluar tu caso vemos que necesita equipamiento de clínica, te orientamos y derivamos de inmediato.
         </p>
       </div>
+  </section>
+  
 
   <!-- Cobertura -->
   <section id="cobertura" class="px-5 py-20">
@@ -696,6 +710,19 @@
     </div>
   </div>
 </div>
+  <button
+  type="button"
+  onclick="abrirModal('modal-vacunas')"
+  aria-haspopup="dialog"
+  aria-controls="modal-vacunas"
+  class="mt-auto self-start inline-flex items-center gap-1.5 pt-4 text-sm font-semibold text-teal-700 hover:text-teal-800 transition-colors cursor-pointer"
+>
+  Ver vacunas y detalles
+  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+  </svg>
+</button>
+
 <script>
   function abrirModal(id) {
     const modal = document.getElementById(id);
