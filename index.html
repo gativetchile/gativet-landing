@@ -489,41 +489,179 @@
   </section>
 
   <!-- FAQ breve -->
-  <section id="faq" class="mx-auto max-w-4xl px-5 pb-20">
-    <p class="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-sage">
-      <span class="h-2 w-2 rounded-full bg-[#63d9cd]"></span>
-      Dudas rápidas
-    </p>
-    <h2 class="mt-2 font-display text-4xl font-semibold text-ink mb-6">Preguntas frecuentes</h2>
-    <div class="space-y-3">
-      <details
-        class="group rounded-2xl border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-5 shadow-sm transition duration-200 hover:border-[#63d9cd] open:border-[#63d9cd] open:shadow-md">
-        <summary
-          class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-bold text-ink marker:content-none">
-          <span>¿Cómo se agendan las visitas?</span>
-          <span
-            class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#63d9cd]/25 text-sm font-bold text-sageDark transition-transform duration-200 group-open:rotate-45">+</span>
-        </summary>
-        <p class="mt-3 border-t border-[#63d9cd]/25 pt-3 text-[15px] leading-relaxed text-emerald-950/75">
-          Directo por WhatsApp para coordinar ruta, horario y tipo de atención en el momento. El formulario de esta
-          página es solo para consultas generales.
-        </p>
-      </details>
-      <details
-        class="group rounded-2xl border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-5 shadow-sm transition duration-200 hover:border-[#63d9cd] open:border-[#63d9cd] open:shadow-md">
-        <summary
-          class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-bold text-ink marker:content-none">
-          <span>¿Atienden urgencias graves a domicilio?</span>
-          <span
-            class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#63d9cd]/25 text-sm font-bold text-sageDark transition-transform duration-200 group-open:rotate-45">+</span>
-        </summary>
-        <p class="mt-3 border-t border-[#63d9cd]/25 pt-3 text-[15px] leading-relaxed text-emerald-950/75">
-          No: si hay dificultad respiratoria severa, convulsiones activas o trauma mayor, priorizamos derivarte de
-          inmediato a un centro con oxígeno y monitoreo.
-        </p>
-      </details>
-    </div>
-  </section>
+ <section id="faq" class="mx-auto max-w-4xl px-5 pb-20">
+  <p class="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-sage">
+    <span class="h-2 w-2 rounded-full bg-[#63d9cd]"></span>
+    Dudas rápidas
+  </p>
+  <h2 class="mt-2 font-display text-4xl font-semibold text-ink mb-6">Preguntas frecuentes</h2>
+  <div class="space-y-3">
+
+    <!-- 1. Agendamiento -->
+    <details
+      class="group rounded-2xl border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-5 shadow-sm transition duration-200 hover:border-[#63d9cd] open:border-[#63d9cd] open:shadow-md">
+      <summary
+        class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-bold text-ink marker:content-none">
+        <span>¿Cómo se agendan las visitas?</span>
+        <span
+          class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#63d9cd]/25 text-sm font-bold text-sageDark transition-transform duration-200 group-open:rotate-45">+</span>
+      </summary>
+      <p class="mt-3 border-t border-[#63d9cd]/25 pt-3 text-[15px] leading-relaxed text-emerald-950/75">
+        Directo por WhatsApp: nos cuentas qué necesita tu peque y coordinamos al tiro ruta, horario y tipo de atención.
+        Si tienes una consulta general y prefieres escribirnos por el formulario de esta página, también lo revisamos,
+        pero las horas se cierran siempre por WhatsApp.
+      </p>
+    </details>
+
+    <!-- 2. Gatos y perros -->
+    <details
+      class="group rounded-2xl border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-5 shadow-sm transition duration-200 hover:border-[#63d9cd] open:border-[#63d9cd] open:shadow-md">
+      <summary
+        class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-bold text-ink marker:content-none">
+        <span>¿Atienden solo gatos o también perros?</span>
+        <span
+          class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#63d9cd]/25 text-sm font-bold text-sageDark transition-transform duration-200 group-open:rotate-45">+</span>
+      </summary>
+      <p class="mt-3 border-t border-[#63d9cd]/25 pt-3 text-[15px] leading-relaxed text-emerald-950/75">
+        Aunque el nombre (y buena parte de nuestra formación) tiene un foco muy especial en medicina felina, también
+        atendemos perros sin problema. Para ambos realizamos consultas, controles, vacunación, desparasitación interna y
+        toma de muestras a domicilio.
+      </p>
+    </details>
+
+    <!-- 3. Cobertura y horarios -->
+    <details
+      class="group rounded-2xl border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-5 shadow-sm transition duration-200 hover:border-[#63d9cd] open:border-[#63d9cd] open:shadow-md">
+      <summary
+        class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-bold text-ink marker:content-none">
+        <span>¿A qué comunas van y atienden los domingos?</span>
+        <span
+          class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#63d9cd]/25 text-sm font-bold text-sageDark transition-transform duration-200 group-open:rotate-45">+</span>
+      </summary>
+      <p class="mt-3 border-t border-[#63d9cd]/25 pt-3 text-[15px] leading-relaxed text-emerald-950/75">
+        Nuestro foco principal está en Santiago desde Providencia hacia el sur, pero también coordinamos visitas a
+        otras comunas de la RM según agenda del día y recargo de traslado. Si solo puedes un domingo o fuera de la
+        jornada habitual, escríbenos y revisamos disponibilidad.
+      </p>
+    </details>
+
+    <!-- 4. Mascotas nerviosas -->
+    <details
+      class="group rounded-2xl border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-5 shadow-sm transition duration-200 hover:border-[#63d9cd] open:border-[#63d9cd] open:shadow-md">
+      <summary
+        class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-bold text-ink marker:content-none">
+        <span>Mi peque es muy tímido o se esconde con desconocidos, ¿igual pueden verlo?</span>
+        <span
+          class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#63d9cd]/25 text-sm font-bold text-sageDark transition-transform duration-200 group-open:rotate-45">+</span>
+      </summary>
+      <p class="mt-3 border-t border-[#63d9cd]/25 pt-3 text-[15px] leading-relaxed text-emerald-950/75">
+        ¡Sí! Justamente para eso evitamos la transportadora y la sala de espera: en su propio territorio suelen bajar un
+        cambio y Nico trabaja con calma, respetando sus tiempos. Un consejo útil: si es de esconderse bajo la cama,
+        ayuda bastante dejarlo un rato antes en una pieza tranquila y sin recovecos imposibles de alcanzar.
+      </p>
+    </details>
+
+    <!-- 5. Varias mascotas -->
+    <details
+      class="group rounded-2xl border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-5 shadow-sm transition duration-200 hover:border-[#63d9cd] open:border-[#63d9cd] open:shadow-md">
+      <summary
+        class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-bold text-ink marker:content-none">
+        <span>¿Pueden revisar a más de una mascota en la misma visita?</span>
+        <span
+          class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#63d9cd]/25 text-sm font-bold text-sageDark transition-transform duration-200 group-open:rotate-45">+</span>
+      </summary>
+      <p class="mt-3 border-t border-[#63d9cd]/25 pt-3 text-[15px] leading-relaxed text-emerald-950/75">
+        Totalmente, y en casas con varios peludos se agradece un montón: te ahorras varios viajes y nadie pasa susto en
+        el camino. Solo avísanos cuántos son al agendar para reservar tiempo suficiente y enviarte el valor total antes
+        de ir.
+      </p>
+    </details>
+
+    <!-- 6. Valores -->
+    <details
+      class="group rounded-2xl border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-5 shadow-sm transition duration-200 hover:border-[#63d9cd] open:border-[#63d9cd] open:shadow-md">
+      <summary
+        class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-bold text-ink marker:content-none">
+        <span>¿Cómo funcionan los valores de la visita?</span>
+        <span
+          class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#63d9cd]/25 text-sm font-bold text-sageDark transition-transform duration-200 group-open:rotate-45">+</span>
+      </summary>
+      <p class="mt-3 border-t border-[#63d9cd]/25 pt-3 text-[15px] leading-relaxed text-emerald-950/75">
+        Trabajamos con una visita base y valores adicionales según lo que necesite tu peque (como vacunas,
+        desparasitación interna, test rápidos o exámenes de laboratorio). Siempre te explicamos el detalle y te enviamos
+        el presupuesto antes de la visita para que decidas tranquilo y sin sorpresas.
+      </p>
+    </details>
+
+    <!-- 7. Seguimiento de exámenes -->
+    <details
+      class="group rounded-2xl border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-5 shadow-sm transition duration-200 hover:border-[#63d9cd] open:border-[#63d9cd] open:shadow-md">
+      <summary
+        class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-bold text-ink marker:content-none">
+        <span>Si le toman exámenes, ¿después tengo que pagar otro control para que me los expliquen?</span>
+        <span
+          class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#63d9cd]/25 text-sm font-bold text-sageDark transition-transform duration-200 group-open:rotate-45">+</span>
+      </summary>
+      <p class="mt-3 border-t border-[#63d9cd]/25 pt-3 text-[15px] leading-relaxed text-emerald-950/75">
+        No. Cuando recibimos los resultados del laboratorio (suelen estar en ~24 horas una vez procesada la muestra),
+        Nico los revisa contigo por WhatsApp en horario hábil para explicarte en palabras simples qué significa cada
+        valor y darte las indicaciones iniciales, sin costo extra. Si el caso requiere seguimiento prolongado, ajustes
+        continuos de tratamientos crónicos, una nueva evaluación física o aparecen síntomas distintos, ahí coordinamos
+        un control a domicilio o una nueva visita.
+      </p>
+    </details>
+
+    <!-- 8. Test previo FeLV -->
+    <details
+      class="group rounded-2xl border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-5 shadow-sm transition duration-200 hover:border-[#63d9cd] open:border-[#63d9cd] open:shadow-md">
+      <summary
+        class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-bold text-ink marker:content-none">
+        <span>¿Es obligatorio hacer test de leucemia (FeLV) antes de vacunar a mi gato?</span>
+        <span
+          class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#63d9cd]/25 text-sm font-bold text-sageDark transition-transform duration-200 group-open:rotate-45">+</span>
+      </summary>
+      <p class="mt-3 border-t border-[#63d9cd]/25 pt-3 text-[15px] leading-relaxed text-emerald-950/75">
+        Lo ideal es hacerlo antes para saber con certeza cómo está tu gato. Pero entendemos que no siempre alcanza el
+        presupuesto para sumar el test: si tu michi está en riesgo de contagio y prefieres vacunar igual, preferimos
+        protegerlo de todas formas, siempre aclarándote con honestidad que si ya tuviera el virus la vacuna no hará
+        efecto y esa dosis se perdería.
+      </p>
+    </details>
+
+    <!-- 9. Antiparasitarios externos -->
+    <details
+      class="group rounded-2xl border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-5 shadow-sm transition duration-200 hover:border-[#63d9cd] open:border-[#63d9cd] open:shadow-md">
+      <summary
+        class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-bold text-ink marker:content-none">
+        <span>¿Aplican antiparasitarios externos (pipetas o comprimidos antipulgas)?</span>
+        <span
+          class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#63d9cd]/25 text-sm font-bold text-sageDark transition-transform duration-200 group-open:rotate-45">+</span>
+      </summary>
+      <p class="mt-3 border-t border-[#63d9cd]/25 pt-3 text-[15px] leading-relaxed text-emerald-950/75">
+        No, realizamos únicamente desparasitación interna. No aplicamos ni vendemos antiparasitarios externos (pipetas,
+        collares ni comprimidos para pulgas y garrapatas), así que te lo contamos de entrada para que no haya
+        confusiones al coordinar tu hora.
+      </p>
+    </details>
+
+    <!-- 10. Urgencias graves -->
+    <details
+      class="group rounded-2xl border border-[#63d9cd]/45 bg-gradient-to-br from-[#eafaf8] via-white to-[#fdf6ea] p-5 shadow-sm transition duration-200 hover:border-[#63d9cd] open:border-[#63d9cd] open:shadow-md">
+      <summary
+        class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-bold text-ink marker:content-none">
+        <span>¿Atienden urgencias graves a domicilio?</span>
+        <span
+          class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#63d9cd]/25 text-sm font-bold text-sageDark transition-transform duration-200 group-open:rotate-45">+</span>
+      </summary>
+      <p class="mt-3 border-t border-[#63d9cd]/25 pt-3 text-[15px] leading-relaxed text-emerald-950/75">
+        No. Si tu peque tiene dificultad respiratoria severa, convulsiones activas, sangrado abundante o sufrió un
+        trauma mayor, lo más seguro es llevarlo directo a una clínica con oxígeno, hospitalización y monitoreo. Si
+        tienes dudas sobre si es para domicilio o urgencia, escríbenos y te orientamos rápido para no perder tiempo.
+      </p>
+    </details>
+
+  </div>
+</section>
 
   <!-- Formulario de Consultas -->
   <section id="consultas" class="border-t border-emerald-950/10 bg-white px-5 py-20">
