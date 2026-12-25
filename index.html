@@ -418,8 +418,21 @@
     <h3 class="font-display text-[1.65rem] font-semibold text-ink">Eutanasia y despedida en casa</h3>
   </div>
   <p class="mt-3 text-base leading-relaxed text-emerald-950/75">
-    Sabemos que es uno de los momentos más difíciles. Por eso te acompañamos con calma, respeto y sin apuros, para que tu peque pueda partir en su hogar, junto a quienes ama y sin el estrés de una clínica. Utilizamos sedación previa para un proceso tranquilo y sin dolor, dándoles el espacio que necesiten para despedirse. Antes de agendar conversamos el caso contigo para orientarte con honestidad en cada paso.
+    Sabemos que es uno de los momentos más difíciles. Por eso te acompañamos con calma, respeto y sin apuros, para que tu peque pueda partir en su hogar, junto a quienes ama y sin el estrés de una clínica.
   </p>
+  <button
+  type="button"
+  onclick="abrirModal('modal-eutanasia')"
+  aria-haspopup="dialog"
+  aria-controls="modal-eutanasia"
+  class="mt-auto self-start inline-flex items-center gap-1.5 pt-4 text-sm font-semibold text-teal-700 hover:text-teal-800 transition-colors cursor-pointer"
+>
+  Cómo es el acompañamiento
+  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+  </svg>
+</button>
+
 </article>
 
       </div>
@@ -962,6 +975,85 @@
         class="rounded-xl bg-teal-700 px-5 py-2.5 text-center text-sm font-semibold text-white hover:bg-teal-800 transition-colors"
       >
         Consultar disponibilidad y valores
+      </a>
+    </div>
+  </div>
+</div>
+<div
+  id="modal-eutanasia"
+  class="modal-gativet fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="titulo-modal-eutanasia"
+  onclick="if (event.target === this) cerrarModal(this.id)"
+>
+  <div class="relative w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-2xl bg-white p-6 shadow-xl sm:p-7">
+    <!-- Botón cerrar -->
+    <button
+      type="button"
+      onclick="cerrarModal('modal-eutanasia')"
+      aria-label="Cerrar ventana"
+      class="absolute top-4 right-4 rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-700 transition-colors cursor-pointer"
+    >
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+
+    <!-- Encabezado -->
+    <div class="pr-8">
+      <h3 id="titulo-modal-eutanasia" class="text-xl font-bold text-slate-900">
+        Eutanasia a domicilio
+      </h3>
+      <p class="mt-1 text-sm text-slate-600">
+        Un acompañamiento respetuoso y sin apuros, para que tu peque parta en casa y junto a quienes ama.
+      </p>
+    </div>
+
+    <!-- Contenido -->
+    <div class="mt-5 space-y-3 text-sm text-slate-700 leading-relaxed">
+      <div class="flex items-start gap-3 rounded-xl border border-slate-100 bg-slate-50 p-4">
+        <svg class="w-5 h-5 mt-0.5 shrink-0 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
+        </svg>
+        <div>
+          <h4 class="font-semibold text-slate-900 mb-0.5">Conversación previa</h4>
+          <p>
+            Antes de agendar, conversamos el caso contigo para orientarte con honestidad en cada paso.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-3 rounded-xl border border-teal-100 bg-teal-50/70 p-4">
+        <svg class="w-5 h-5 mt-0.5 shrink-0 text-teal-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+        </svg>
+        <div>
+          <h4 class="font-semibold text-teal-900 mb-0.5">Sedación y despedida tranquila</h4>
+          <p class="text-teal-900/85">
+            Utilizamos sedación previa para un proceso tranquilo y sin dolor, dándoles el espacio que necesiten para despedirse.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Botones de acción -->
+    <div class="mt-6 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+      <button
+        type="button"
+        onclick="cerrarModal('modal-eutanasia')"
+        class="rounded-xl border border-slate-200 px-4 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-50 transition-colors cursor-pointer"
+      >
+        Cerrar
+      </button>
+      <a
+        href="https://wa.me/56983334242?text=hola%2C%20necesito%20orientaci%C3%B3n%20sobre%20eutanasia%20a%20domicilio"
+        target="_blank"
+        rel="noopener noreferrer"
+        onclick="cerrarModal('modal-eutanasia')"
+        class="rounded-xl bg-teal-700 px-5 py-2.5 text-center text-sm font-semibold text-white hover:bg-teal-800 transition-colors"
+      >
+        Conversar con nosotros
       </a>
     </div>
   </div>
