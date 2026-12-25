@@ -710,18 +710,127 @@
     </div>
   </div>
 </div>
-  <button
-  type="button"
-  onclick="abrirModal('modal-vacunas')"
-  aria-haspopup="dialog"
-  aria-controls="modal-vacunas"
-  class="mt-auto self-start inline-flex items-center gap-1.5 pt-4 text-sm font-semibold text-teal-700 hover:text-teal-800 transition-colors cursor-pointer"
+<div
+  id="modal-vacunas"
+  class="modal-gativet fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="titulo-modal-vacunas"
+  onclick="if (event.target === this) cerrarModal(this.id)"
 >
-  Ver vacunas y detalles
-  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-  </svg>
-</button>
+  <div class="relative w-full max-w-xl max-h-[90vh] overflow-y-auto rounded-2xl bg-white p-6 shadow-xl sm:p-7">
+    <!-- Botón cerrar -->
+    <button
+      type="button"
+      onclick="cerrarModal('modal-vacunas')"
+      aria-label="Cerrar ventana"
+      class="absolute top-4 right-4 rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-700 transition-colors cursor-pointer"
+    >
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+
+    <!-- Encabezado -->
+    <div class="pr-8">
+      <h3 id="titulo-modal-vacunas" class="text-xl font-bold text-slate-900">
+        Prevención y vacunación
+      </h3>
+      <p class="mt-1 text-sm text-slate-600">
+        Esquemas adaptados a la edad, estilo de vida y carnet previo de tu mascota, en la tranquilidad de tu casa.
+      </p>
+    </div>
+
+    <!-- Contenido -->
+    <div class="mt-5 space-y-4 text-sm text-slate-700">
+      <!-- Vacunas por especie -->
+      <div class="grid gap-4 sm:grid-cols-2">
+        <!-- Gatos -->
+        <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
+          <h4 class="font-semibold text-slate-900 mb-2.5">Vacunas para gatos</h4>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 mt-0.5 shrink-0 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              <span><strong>Triple felina</strong></span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 mt-0.5 shrink-0 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              <span><strong>Leucemia felina (FeLV)</strong><br /><span class="text-xs text-slate-500">Idealmente con testeo previo</span></span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 mt-0.5 shrink-0 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              <span><strong>Antirrábica</strong></span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Perros -->
+        <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
+          <h4 class="font-semibold text-slate-900 mb-2.5">Vacunas para perros</h4>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 mt-0.5 shrink-0 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              <span><strong>Séxtuple u óctuple</strong><br /><span class="text-xs text-slate-500">Priorizamos séxtuple, según disponibilidad</span></span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 mt-0.5 shrink-0 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              <span><strong>KC</strong> <span class="text-xs text-slate-500">(tos de las perreras)</span></span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Nota sobre FeLV -->
+      <div class="rounded-xl bg-teal-50 border border-teal-100 p-4">
+        <h4 class="font-semibold text-teal-900 mb-1">Sobre la vacuna de leucemia felina (FeLV)</h4>
+        <p class="text-teal-800 leading-relaxed">
+          Idealmente recomendamos realizar un test rápido antes de vacunar. Si no es posible asumir ese gasto y tu gato está en riesgo de contagio, preferimos vacunar igualmente, aclarando siempre que si ya está infectado la vacuna no tendrá efecto y esa dosis se perdería.
+        </p>
+      </div>
+
+      <!-- Antiparasitarios -->
+      <div class="rounded-xl bg-amber-50/70 border border-amber-200 p-4">
+        <h4 class="font-semibold text-amber-900 mb-1">Desparasitación interna</h4>
+        <p class="text-amber-800 leading-relaxed">
+          Realizamos únicamente <strong>desparasitación interna</strong>. No aplicamos ni comercializamos antiparasitarios externos (pipetas, collares ni comprimidos para pulgas y garrapatas).
+        </p>
+      </div>
+
+      <p class="text-xs text-slate-500">
+        Las vacunas y antiparasitarios tienen un valor adicional a la visita base y se definen en conjunto con el médico según evaluación clínica y disponibilidad de stock.
+      </p>
+    </div>
+
+    <!-- Botones de acción -->
+    <div class="mt-6 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+      <button
+        type="button"
+        onclick="cerrarModal('modal-vacunas')"
+        class="rounded-xl border border-slate-200 px-4 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-50 transition-colors cursor-pointer"
+      >
+        Cerrar
+      </button>
+      <a
+        href="#contacto"
+        onclick="cerrarModal('modal-vacunas')"
+        class="rounded-xl bg-teal-700 px-5 py-2.5 text-center text-sm font-semibold text-white hover:bg-teal-800 transition-colors"
+      >
+        Consultar disponibilidad y valores
+      </a>
+    </div>
+  </div>
+</div>
+
 
 <script>
   function abrirModal(id) {
