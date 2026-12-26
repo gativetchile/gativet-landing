@@ -676,6 +676,14 @@
         trauma mayor, lo más seguro es llevarlo directo a una clínica con oxígeno, hospitalización y monitoreo. Si
         tienes dudas sobre si es para domicilio o urgencia, escríbenos y te orientamos rápido para no perder tiempo.
       </p>
+      <!-- Apartado existente con enlace al modal -->
+<p class="text-sm text-stone-600 leading-relaxed">
+  <strong class="text-stone-800">Qué no realizamos en domicilio:</strong> urgencias vitales, hospitalización, cirugías, radiografías ni ecografías. Si al evaluar tu caso vemos que necesita equipamiento de clínica, te orientamos y derivamos de inmediato.
+  <button type="button" onclick="abrirModal('modal-urgencias')" class="inline-flex items-center gap-1 font-semibold text-amber-700 hover:text-amber-800 underline underline-offset-2 decoration-amber-400 ml-1 transition-colors cursor-pointer">
+    ¿Cómo reconocer una urgencia?
+  </button>
+</p>
+
     </details>
 
   </div>
@@ -692,7 +700,7 @@
       <h2 class="mt-2 font-display text-4xl font-semibold text-ink">Escríbenos a GatiVet</h2>
       <p class="mt-2 text-base text-emerald-950/75">
         ¿Dudas sobre vacunas, exámenes, cobertura o convenios? Tu mensaje llegará directo a <span
-          class="font-semibold text-ink">gativet.chile@gmail.com</span>. Para reservar hora, usa WhatsApp.
+          class="font-semibold text-ink">equipo@gativet.cl</span>. Para reservar hora, usa WhatsApp.
       </p>
 
       <form id="consulta-form" action="https://formsubmit.co/ajax/gativet.chile@gmail.com" method="POST"
@@ -1066,6 +1074,118 @@
     </div>
   </div>
 </div>
+  <!-- Modal: Señales de urgencia -->
+<div id="modal-urgencias" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-urgencias" onclick="if(event.target === this) cerrarModal('modal-urgencias')">
+  <div class="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-2xl bg-white shadow-2xl border border-stone-200">
+    
+    <!-- Encabezado -->
+    <div class="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-amber-100 bg-amber-50/95 backdrop-blur px-6 py-4">
+      <div>
+        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-700 mb-1">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z"/>
+          </svg>
+          Guía rápida para tutores
+        </span>
+        <h3 id="titulo-modal-urgencias" class="text-xl font-bold text-stone-900">
+          ¿Cómo saber si es una urgencia?
+        </h3>
+        <p class="text-sm text-stone-600 mt-0.5">
+          El bienestar de tu bebé es lo primero. Si notas alguna de estas señales, el tiempo es clave.
+        </p>
+      </div>
+      <button type="button" onclick="cerrarModal('modal-urgencias')" class="rounded-full p-2 text-stone-400 hover:bg-stone-200/70 hover:text-stone-700 transition-colors cursor-pointer" aria-label="Cerrar ventana">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Contenido -->
+    <div class="p-6 space-y-6">
+      
+      <!-- Bloque 1: Señales de alarma -->
+      <section>
+        <h4 class="flex items-center gap-2 text-base font-bold text-stone-900 mb-3">
+          <span class="flex h-6 w-6 items-center justify-center rounded-full bg-rose-100 text-rose-700 text-xs font-bold">!</span>
+          Ve directo a una clínica con urgencia 24h si notas:
+        </h4>
+        <ul class="space-y-3 text-sm text-stone-700">
+          <li class="flex gap-3 p-3 rounded-xl bg-rose-50/60 border border-rose-100">
+            <span class="text-rose-600 font-bold mt-0.5">•</span>
+            <div>
+              <strong class="text-stone-900">Dificultad para respirar:</strong>
+              jadeo con la boca abierta (en gatos casi siempre es grave), respiración muy agitada/forzada, o encías pálidas, azuladas o muy blancas.
+            </div>
+          </li>
+          <li class="flex gap-3 p-3 rounded-xl bg-rose-50/60 border border-rose-100">
+            <span class="text-rose-600 font-bold mt-0.5">•</span>
+            <div>
+              <strong class="text-stone-900">No puede orinar:</strong>
+              va muchas veces al arenero o intenta hacer pipí, hace fuerza, maúlla/llora de dolor y no sale nada (o solo gotas con sangre). <em>Es una urgencia vital, sobre todo en gatos machos.</em>
+            </div>
+          </li>
+          <li class="flex gap-3 p-3 rounded-xl bg-rose-50/60 border border-rose-100">
+            <span class="text-rose-600 font-bold mt-0.5">•</span>
+            <div>
+              <strong class="text-stone-900">Convulsiones, desmayos o parálisis súbita:</strong>
+              pérdida de consciencia, temblores fuertes, desorientación repentina o si de pronto no puede mover sus patitas traseras.
+            </div>
+          </li>
+          <li class="flex gap-3 p-3 rounded-xl bg-rose-50/60 border border-rose-100">
+            <span class="text-rose-600 font-bold mt-0.5">•</span>
+            <div>
+              <strong class="text-stone-900">Vómitos o diarrea persistentes / con sangre:</strong>
+              especialmente si no logra retener agua, vomita varias veces seguidas o está muy decaído/sin respuesta.
+            </div>
+          </li>
+          <li class="flex gap-3 p-3 rounded-xl bg-rose-50/60 border border-rose-100">
+            <span class="text-rose-600 font-bold mt-0.5">•</span>
+            <div>
+              <strong class="text-stone-900">Golpes graves, heridas o intoxicaciones:</strong>
+              caídas de altura, atropellos, sangrado que no se detiene, o sospecha de haber comido algo tóxico (lirios en gatos, medicamentos humanos, veneno, chocolate, etc.).
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Bloque 2: Por qué ir a clínica -->
+      <section class="rounded-xl bg-stone-50 border border-stone-200 p-4">
+        <h4 class="text-sm font-bold text-stone-900 mb-1.5">
+          ¿Por qué estas situaciones no se atienden a domicilio?
+        </h4>
+        <p class="text-sm text-stone-600 leading-relaxed">
+          En estos casos tu mascota puede necesitar oxígeno, fluidoterapia endovenosa intensiva, monitoreo continuo, cirugía o exámenes de imagen (radiografías/ecografías) al instante. Esperar una visita en casa podría hacerle perder tiempo valioso.
+        </p>
+      </section>
+
+      <!-- Bloque 3: Qué hacer si hay duda -->
+      <section class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <h4 class="text-sm font-bold text-emerald-950">
+            ¿No estás seguro de si es urgencia?
+          </h4>
+          <p class="text-sm text-emerald-900/80 mt-0.5">
+            Si no ves una señal grave pero estás preocupado, escríbenos por WhatsApp con un breve resumen (o un video de 10 segundos si es respiración o movilidad) y te orientamos si conviene ir a clínica o agendar en casa.
+          </p>
+        </div>
+        <a href="https://wa.me/569XXXXXXXX?text=Hola%20GatiVet%2C%20tengo%20dudas%20si%20lo%20de%20mi%20mascota%20es%20urgencia%20o%20consulta%20a%20domicilio." target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center justify-center rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2.5 transition-colors">
+          Consultar por WhatsApp
+        </a>
+      </section>
+
+    </div>
+
+    <!-- Pie -->
+    <div class="flex justify-end border-t border-stone-100 bg-stone-50/50 px-6 py-3">
+      <button type="button" onclick="cerrarModal('modal-urgencias')" class="rounded-xl border border-stone-300 bg-white hover:bg-stone-50 text-stone-700 text-sm font-semibold px-5 py-2 transition-colors cursor-pointer">
+        Entendido
+      </button>
+    </div>
+
+  </div>
+</div>
+
 
 
 <script>
