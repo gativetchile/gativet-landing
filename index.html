@@ -836,8 +836,6 @@
     </div>
   </div>
 
-  <script src="./static/media/js/app.js" defer></script>
-
   <div
     id="modal-examenes"
     class="modal-gativet fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4"
@@ -1296,6 +1294,59 @@
       abiertos.forEach((modal) => cerrarModal(modal.id));
     });
   </script>
+
+  <script>
+  (function () {
+    const form = document.getElementById("consulta-form");
+    const btn = document.getElementById("consulta-btn");
+    const estado = document.getElementById("consulta-estado");
+    const modal = document.getElementById("consulta-modal");
+    const cerrarBtn = document.getElementById("consulta-modal-cerrar");
+    if (!form || !modal) return;
+
+    const abrirModal = () => {
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    };
+    const cerrarModal = () => {
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    };
+
+    cerrarBtn?.addEventListener("click", cerrarModal);
+    modal.addEventListener("click", (e) => { if (e.target === modal) cerrarModal(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") cerrarModal(); });
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const textoOriginal = btn ? btn.textContent : "";
+      if (btn) { btn.disabled = true; btn.textContent = "Enviando..."; }
+      if (estado) { estado.className = "sm:col-span-2 hidden rounded-xl px-4 py-3 text-[15px] font-semibold"; }
+
+      try {
+        const res = await fetch(form.action, {
+          method: "POST",
+          body: new FormData(form),
+          headers: { Accept: "application/json" }
+        });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && (data.success === "true" || data.success === true || Object.keys(data).length === 0)) {
+          form.reset();
+          abrirModal();
+        } else {
+          throw new Error("Error en envío");
+        }
+      } catch {
+        if (estado) {
+          estado.textContent = "No se pudo enviar por correo. Intenta de nuevo o escríbenos por WhatsApp.";
+          estado.className = "sm:col-span-2 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-[15px] font-semibold text-red-800";
+        }
+      } finally {
+        if (btn) { btn.disabled = false; btn.textContent = textoOriginal || "Enviar consulta por correo"; }
+      }
+    });
+  })();
+</script>
 
 </body>
 
